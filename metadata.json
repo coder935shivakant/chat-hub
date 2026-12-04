@@ -1,0 +1,6 @@
+{
+  "name": "MyBAZAARIO Connect",
+  "description": "Secure internal real-time team messaging workspace exclusively for MyBAZAARIO company members across departments.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
